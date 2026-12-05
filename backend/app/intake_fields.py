@@ -509,6 +509,50 @@ class ThresholdCfgInput(Intake):
     )
 
 
+class StaticBaselineInput(Intake):
+    '静载试验基准由评估员按试验编号与加载步骤登记参考挠度，桥段与载荷级别须与试验对应。'
+    field_1: str = Field(
+        alias='试验编号',
+        min_length=1,
+    )
+    field_2: str = Field(
+        alias='加载步骤',
+        min_length=1,
+    )
+    field_3: str = Field(
+        alias='参考挠度',
+        min_length=1,
+    )
+    field_4: str | None = Field(
+        alias='桥段',
+        default=None,
+    )
+    field_5: str | None = Field(
+        alias='载荷级别',
+        default=None,
+    )
+    field_6: str | None = Field(
+        alias='单位',
+        default=None,
+    )
+    field_7: str | None = Field(
+        alias='登记编号',
+        default=None,
+    )
+    field_8: str | None = Field(
+        alias='负责人',
+        default=None,
+    )
+    field_9: str | None = Field(
+        alias='生效版本',
+        default=None,
+    )
+    field_10: str | None = Field(
+        alias='备注说明',
+        default=None,
+    )
+
+
 class PeriodicInput(Intake):
     '周期采集由负责人核对采集间隔与起止时段后，执行启动计划。'
     field_1: str = Field(
@@ -668,6 +712,7 @@ PAYLOADS = {
     'transform': TransformInput,
     'scada_link': ScadaLinkInput,
     'threshold_cfg': ThresholdCfgInput,
+    'static_baseline': StaticBaselineInput,
     'periodic': PeriodicInput,
     'event_log': EventLogInput,
     'dispatch_lease': DispatchLeaseInput,

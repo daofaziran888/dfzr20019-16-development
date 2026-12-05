@@ -508,6 +508,7 @@ SEED_ROWS: dict[str, list[dict[str, Any]]] = {
   '负责人': '阈值配置样例3',
   '生效版本': '阈值配置样例3',
   '备注说明': '阈值配置样例3'}],
+    "static_baseline": [],
     "periodic": [{'id': 1,
   'status': '草稿',
   'pending': True,

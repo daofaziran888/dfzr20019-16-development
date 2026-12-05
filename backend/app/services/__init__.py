@@ -16,6 +16,7 @@ from app.services.quality_flag import QualityFlagService
 from app.services.transform import TransformService
 from app.services.scada_link import ScadaLinkService
 from app.services.threshold_cfg import ThresholdCfgService
+from app.services.static_baseline import StaticBaselineService
 from app.services.periodic import PeriodicService
 from app.services.event_log import EventLogService
 from app.services.dispatch_lease import DispatchLeaseService
@@ -36,6 +37,7 @@ SERVICES: dict[str, BaseModuleService] = {
     "transform": TransformService(),
     "scada_link": ScadaLinkService(),
     "threshold_cfg": ThresholdCfgService(),
+    "static_baseline": StaticBaselineService(),
     "periodic": PeriodicService(),
     "event_log": EventLogService(),
     "dispatch_lease": DispatchLeaseService(),
